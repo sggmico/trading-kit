@@ -1,0 +1,70 @@
+# Claude Code 相关（必须忽略）
+.claude/
+CLAUDE.md
+
+# 本地文件（必须忽略）
+*.local
+*.local/
+.local
+.local/
+docs.local/
+
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 构建产物
+dist/
+build/
+*.tsbuildinfo
+
+# 环境变量和敏感信息
+.env
+.env.local
+.env.*.local
+**/secrets.*
+**/api_keys.*
+**/*secret*
+**/*credential*
+config/*.local.*
+config/keys/
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+data/
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+*.code-workspace
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+
+# 缓存
+.cache/
+.parcel-cache/
+.turbo/
+
+# PM2
+.pm2/
+ecosystem.config.js
+
+# 临时文件
+*.tmp
+*.temp
+tmp/
+temp/
+
+# 系统文件
+Thumbs.db
+.Spotlight-V100
+.Trashes
